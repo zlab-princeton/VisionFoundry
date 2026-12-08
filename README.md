@@ -252,3 +252,7 @@ This project builds on several strong open-source foundations:
 - [ms-swift](https://github.com/modelscope/ms-swift) for SFT training infrastructure
 - [verl](https://github.com/verl-project/verl) for GRPO training infrastructure
 - [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) for multimodal evaluation
+
+## Local Generator and Verifier
+
+See [the local pipeline recipe](data_engine/LOCAL_PIPELINE.md) for Qwen-Image generation, the Qwen2.5-VL-3B verifier, and resume support.
